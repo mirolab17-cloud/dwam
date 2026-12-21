@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">دوام</string>
+    <string name="channel_attendance_name">خدمة الحضور التلقائي</string>
+    <string name="channel_attendance_desc">تُبقي رصد الدخول والخروج والرسائل الفورية نشطاً</string>
+    <string name="channel_messages_name">رسائل الإدارة</string>
+    <string name="channel_messages_desc">رسائل إلزامية من الإدارة تتطلب رداً</string>
+    <string name="channel_messages_urgent_name">رسائل إدارة عاجلة</string>
+    <string name="channel_messages_urgent_desc">تنبيهات عاجلة تظهر فوق شاشة القفل</string>
+</resources>
