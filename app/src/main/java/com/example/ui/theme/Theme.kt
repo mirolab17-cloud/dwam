@@ -1,6 +1,5 @@
 package com.example.ui.theme
 
-import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Shapes
@@ -39,39 +38,43 @@ private val DawamLightColors = lightColorScheme(
 )
 
 private val DawamDarkColors = darkColorScheme(
-    primary = Color(0xFF4FD1B5),
-    onPrimary = Color(0xFF00382D),
-    primaryContainer = Color(0xFF005142),
-    onPrimaryContainer = Color(0xFFCFF2E8),
-    secondary = Color(0xFF9ECAD8),
-    onSecondary = Color(0xFF053340),
-    secondaryContainer = Color(0xFF1C4A58),
-    onSecondaryContainer = Color(0xFFD6E6EC),
-    tertiary = Color(0xFFFBBF24),
-    onTertiary = Color(0xFF451A03),
-    tertiaryContainer = Color(0xFF78350F),
-    onTertiaryContainer = Color(0xFFFEF3C7),
+    primary = Color(0xFF9CC5AD),
+    onPrimary = Color(0xFF183629),
+    primaryContainer = Color(0xFF345B46),
+    onPrimaryContainer = Color(0xFFE1ECE5),
+    secondary = Color(0xFFB7C9BE),
+    onSecondary = Color(0xFF26382D),
+    secondaryContainer = Color(0xFF394D40),
+    onSecondaryContainer = Color(0xFFE7EDE8),
+    tertiary = Color(0xFFD9C49A),
+    onTertiary = Color(0xFF3D301C),
+    tertiaryContainer = Color(0xFF59482D),
+    onTertiaryContainer = Color(0xFFF3EBDD),
     background = SurfaceDark,
     onBackground = OnSurfaceDark,
     surface = SurfaceCardDark,
     onSurface = OnSurfaceDark,
     surfaceVariant = SurfaceVariantDark,
     onSurfaceVariant = OnSurfaceVariantDark,
-    error = Color(0xFFFCA5A5),
-    onError = Color(0xFF7F1D1D),
-    errorContainer = Color(0xFF7F1D1D),
-    onErrorContainer = Color(0xFFFEE2E2)
+    error = Color(0xFFE6A09A),
+    onError = Color(0xFF541F1C),
+    errorContainer = Color(0xFF6D302B),
+    onErrorContainer = Color(0xFFF8E7E5)
 )
 
 val DawamShapes = Shapes(
-    small = RoundedCornerShape(10.dp),
-    medium = RoundedCornerShape(16.dp),
-    large = RoundedCornerShape(24.dp)
+    extraSmall = RoundedCornerShape(8.dp),
+    small = RoundedCornerShape(12.dp),
+    medium = RoundedCornerShape(18.dp),
+    large = RoundedCornerShape(24.dp),
+    extraLarge = RoundedCornerShape(30.dp)
 )
 
 @Composable
 fun DawamTheme(
-    darkTheme: Boolean = isSystemInDarkTheme(),
+    // The agreed default is always the light Soft Premium identity.
+    // Dark colors remain available for an explicit future user preference.
+    darkTheme: Boolean = false,
     content: @Composable () -> Unit
 ) {
     val colorScheme = if (darkTheme) DawamDarkColors else DawamLightColors
