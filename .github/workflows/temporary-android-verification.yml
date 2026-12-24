@@ -19,8 +19,10 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-      - name: Accept Android SDK licenses
-        run: yes | sdkmanager --licenses
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+        with:
+          packages: platform-tools
       - name: Install Android platform
         run: sdkmanager --install "platforms;android-36" "build-tools;36.0.0"
       - name: Run unit tests and assemble debug APK
